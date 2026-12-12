@@ -1,0 +1,12 @@
+# Ensure consistent line endings and accurate GitHub Linguist language stats
+* text=auto
+
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+*.css linguist-detectable=true
+*.html linguist-detectable=true
+
+package-lock.json linguist-generated=true
+*.mp3 binary
+*.png binary
+*.pptx binary
