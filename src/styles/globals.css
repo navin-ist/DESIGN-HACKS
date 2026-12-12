@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  /* Backgrounds — Deep Black & Navy Space */
+  --bg-void: #03050c;
+  --bg-canopy: #060a17;
+  --bg-stone: #0a1024;
+  --bg-steel: #101833;
+
+  /* Reference Palette — Electric Blue, Violet, Purple, Warm Orange */
+  --cyan-cad: #3b82f6;
+  --cyan-glow: #60a5fa;
+  --violet-accent: #8b5cf6;
+  --purple-accent: #a855f7;
+  --orange-warm: #f97316;
+  --amber-panel: #f59e0b;
+  --silver-metal: #cbd5e1;
+
+  /* Typography */
+  --text-ivory: #f8fafc;
+  --text-mist: #94a3b8;
+
+  /* Hairline Borders */
+  --border-gold-hairline: rgba(139, 92, 246, 0.28);
+  --border-emerald-hairline: rgba(59, 130, 246, 0.28);
+
+  /* Font Stacks */
+  --font-mythic: "Orbitron", "Space Grotesk", sans-serif;
+  --font-tech: "Orbitron", "Syne", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-body: "Plus Jakarta Sans", "Inter", sans-serif;
+}
+
+html {
+  background-color: var(--bg-void);
+  color: var(--text-ivory);
+  font-family: var(--font-body);
+}
+
+@keyframes slowOrbitSpin {
+  from {
+    transform: rotateX(72deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(72deg) rotateZ(360deg);
+  }
+}
+
+@keyframes gentlePanelFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes heroSheen {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  55%,
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+  }
+}
+
+@keyframes heroLineSweep {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes eqPulse1 {
+  0%, 100% { height: 6px; }
+  50% { height: 15px; }
+}
+
+@keyframes eqPulse2 {
+  0%, 100% { height: 13px; }
+  45% { height: 5px; }
+  80% { height: 16px; }
+}
+
+@keyframes eqPulse3 {
+  0%, 100% { height: 8px; }
+  35% { height: 17px; }
+  70% { height: 6px; }
+}
+
+@keyframes eqPulse4 {
+  0%, 100% { height: 14px; }
+  55% { height: 6px; }
+}
+
+@keyframes heroFadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
